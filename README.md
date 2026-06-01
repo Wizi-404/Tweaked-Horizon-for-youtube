@@ -11,3 +11,14 @@ _**What this tweaks add?**_
 - Minimal frosted glass UI in some areas
 - Ambient background for the carousel background(Similar to Ambient feature for when watching videos)
 - And a  "wavy" border/partition between the carousel thumbnail and carousel background.
+
+
+_**How to apply the extension?**_
+1. Download the zip(Tweaked UI) from releases page of this repo
+2. Extract
+3. Go to your chromium browser -> settings -> Search for "extensions" -> click Manage extentions
+4. On the top right corner enable "Developer mode"
+5. Look for Load unpacked
+6. A window will pop-up and select your extracted folder
+7. The extension will be imported, enable it
+8. You're good to go!
